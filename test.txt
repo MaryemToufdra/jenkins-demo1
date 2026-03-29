@@ -1,0 +1,2 @@
+echo Nouveau build déclenché automatiquement
+pause
